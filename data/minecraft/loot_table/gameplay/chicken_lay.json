@@ -8,73 +8,61 @@
           "children": [
             {
               "type": "minecraft:item",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:components": {
-                      "minecraft:chicken/variant": "minecraft:temperate"
-                    }
+              "condition": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:components": {
+                    "minecraft:chicken/variant": "minecraft:temperate"
                   }
                 }
-              ],
+              },
               "name": "minecraft:egg"
             },
             {
               "type": "minecraft:item",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:components": {
-                      "minecraft:chicken/variant": "minecraft:warm"
-                    }
+              "condition": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:components": {
+                    "minecraft:chicken/variant": "minecraft:warm"
                   }
                 }
-              ],
+              },
               "name": "minecraft:brown_egg"
             },
             {
               "type": "minecraft:item",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:components": {
-                      "minecraft:chicken/variant": "minecraft:cold"
-                    }
+              "condition": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:components": {
+                    "minecraft:chicken/variant": "minecraft:cold"
                   }
                 }
-              ],
+              },
               "name": "minecraft:blue_egg"
             }
           ]
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
-    "entries": [
-      {
-        "type": "minecraft:item",
-        "functions": [
-          {
-            "count": {
-              "type": "minecraft:uniform",
-              "max": 1.0,
-              "min": 0.0
-            },
-            "function": "minecraft:set_count"
-          }
-        ],
-        "name": "minecraft:feather"
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:feather"
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 1,
+        "min": 0
       }
-    ],
-    "rolls": 1.0
-  }
+    }
   ],
   "random_sequence": "minecraft:gameplay/chicken_lay"
 }
