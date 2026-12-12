@@ -107,6 +107,10 @@ Skeleton skulls can be obtained from **piglin bartering**. (Piglins spawn in **b
 
 ![](images/zombie_head.png)
 
+### Ice Ball
+
+Ice balls have a chance to drop from **breaking ice**.
+
 ### Ink Sac
 
 1 ink sac can be crafted from **1 water bucket** and **1 coal/charcoal** (shapeless).
